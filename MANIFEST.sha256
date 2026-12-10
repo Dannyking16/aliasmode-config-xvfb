@@ -1,0 +1,11 @@
+e6c8aeca04e05ccca426cde33e2b4d5620634abe83e06790e906f99289ea41bc  omni.ja
+7b7c69b705f24be36f89f1fe92d34db600bd90213fa5c67572496408f4e9c004  aliasmode-bin
+ee363675f642ffeb35ce4bfb5512b5b1cbb184c04fbc9e1c437207f9319a1df9  precomplete
+fc954c8b10da6d5d56ea835e51eed9a6ce7d2e2fdd8ecc339229aeab566b09a0  application.ini
+ee26947c104f0ae07daddbca45e04cbb60b085a4dec5181c6c7134bc481d1b8d  platform.ini
+# BINAIRE NON INCLUS (volontaire — config uniquement).
+# Pour reproduire l'installation complète :
+#   1. binaire : reconstruire depuis Camoufox upstream source_revision 7a4ac0d4dca2dfdeb277f521824a26efb0b6a7b6
+#      (v156.0.1-beta.36, voir aliasmode-provenance.json) OU fournir aliasmode-bin + lib/ séparément,
+#   2. vérifier le build obtenu contre les sha256 ci-dessus (omni.ja notamment),
+#   3. le dossier fonts/ (1.5 Mo de TTF, données pas config) doit être copié dans le dossier firefox/ du binaire.
